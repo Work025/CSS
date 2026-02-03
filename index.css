@@ -1,0 +1,506 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(circle at 80% 20%, rgba(0, 255, 255, .25), transparent 40%),
+        radial-gradient(circle at 20% 70%, rgba(80, 120, 255, .3), transparent 45%),
+        linear-gradient(180deg, #050a3a, #020017);
+}
+
+/* ✨ AURORA GLOW */
+.glow {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: .6;
+    mix-blend-mode: screen;
+    animation: float 14s ease-in-out infinite alternate;
+}
+
+.g1 {
+    background: #2bffff;
+    top: 10%;
+    left: 10%;
+}
+
+.g2 {
+    background: #4a6cff;
+    bottom: 20%;
+    right: 15%;
+    animation-delay: 3s;
+}
+
+.g3 {
+    background: #0011ff;
+    top: 50%;
+    left: 45%;
+    animation-delay: 6s;
+}
+
+/* 🎞 FLOAT ANIMATION */
+@keyframes float {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    100% {
+        transform: translate(80px, -60px) scale(1.1);
+    }
+}
+
+/* 💎 GLASS CENTER CARD */
+.glass {
+    position: relative;
+    z-index: 5;
+    padding: 50px 80px;
+    color: white;
+    font-size: 32px;
+    font-weight: 600;
+    border-radius: 24px;
+
+    background: rgba(255, 255, 255, .08);
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 0 80px rgba(0, 255, 255, .3),
+        inset 0 0 40px rgba(255, 255, 255, .1);
+}
+
+/* 🌊 WAVE */
+.wave {
+    position: absolute;
+    bottom: -40px;
+    width: 100%;
+    filter: blur(40px);
+}
+
+.container2 {
+    position: relative;
+    height: 100vh;
+    background: radial-gradient(circle at top, #0b0b1f, #020017);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* 🖱 Mouse glow */
+.mouse-glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(0, 255, 255, .4), transparent 60%);
+    border-radius: 50%;
+    filter: blur(80px);
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}
+
+/* 🧊 PANEL */
+.panel {
+    position: relative;
+    z-index: 2;
+    padding: 70px 110px;
+    text-align: center;
+    color: white;
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, .06);
+    backdrop-filter: blur(22px);
+
+    transform-style: preserve-3d;
+    transition: transform .2s ease;
+}
+
+/* ⚡ NEON BORDER */
+.neon::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 32px;
+    background: linear-gradient(90deg,
+            #00ffff,
+            #4a6cff,
+            #ff00ff,
+            #00ffff);
+    background-size: 300%;
+    z-index: -1;
+    filter: blur(10px);
+    animation: neonRun 6s linear infinite;
+}
+
+@keyframes neonRun {
+    0% {
+        background-position: 0%;
+    }
+
+    100% {
+        background-position: 300%;
+    }
+}
+
+/* 🌀 3D hover tilt */
+.panel:hover {
+    transform: rotateX(8deg) rotateY(-8deg) scale(1.05);
+}
+
+/* 📱 MOBILE LOOK */
+@media (max-width: 768px) {
+    .panel {
+        padding: 40px 30px;
+        border-radius: 22px;
+    }
+
+    .panel h1 {
+        font-size: 24px;
+    }
+
+    .panel p {
+        font-size: 14px;
+        opacity: .8;
+    }
+
+    .mouse-glow {
+        width: 200px;
+        height: 200px;
+        filter: blur(60px);
+    }
+}
+
+.container3 {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(180deg,
+            #f8f9ff,
+            #eef1ff);
+    color: #1a1a1a;
+}
+
+/* 🌿 BLOBS (organic shapes) */
+.blob {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: .7;
+    animation: blobMove 18s ease-in-out infinite alternate;
+}
+
+.b1 {
+    background: #c7d2ff;
+    top: 10%;
+    left: 10%;
+}
+
+.b2 {
+    background: #b8f3e5;
+    bottom: 15%;
+    right: 10%;
+    animation-delay: 4s;
+}
+
+@keyframes blobMove {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    100% {
+        transform: translate(120px, -80px) scale(1.15);
+    }
+}
+
+/* 📄 CONTENT */
+.content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+    text-align: center;
+}
+
+.content h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.content p {
+    font-size: 18px;
+    line-height: 1.7;
+    opacity: .8;
+}
+
+/* 🧩 CARDS */
+.cards {
+    margin-top: 50px;
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+}
+
+.card {
+    padding: 28px 36px;
+    border-radius: 18px;
+    font-size: 18px;
+    font-weight: 500;
+
+    background: rgba(255, 255, 255, .7);
+    backdrop-filter: blur(14px);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, .08);
+
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, .15);
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+    .content h2 {
+        font-size: 32px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+
+.container4 {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    font-family: 'Arial', sans-serif;
+}
+
+/* ⬛ LEFT */
+.split.left {
+    flex: 1;
+    background: #0b0b0b;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.split.left h1 {
+    font-size: 120px;
+    letter-spacing: -4px;
+}
+
+/* ⬜ RIGHT */
+.split.right {
+    flex: 1;
+    background: #f5f5f5;
+    color: #111;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px;
+    gap: 30px;
+}
+
+.split.right p {
+    font-size: 28px;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+/* 🔲 BUTTON */
+.split.right button {
+    width: fit-content;
+    padding: 16px 36px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+
+    border: 2px solid #111;
+    background: transparent;
+    cursor: pointer;
+
+    transition: all .3s ease;
+}
+
+.split.right button:hover {
+    background: #111;
+    color: #fff;
+}
+
+.container5 {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: 'Roboto', sans-serif;
+    color: #e5faff;
+
+    background:
+        linear-gradient(180deg, #05090f, #020407),
+        repeating-linear-gradient(90deg,
+            rgba(0, 255, 255, .03),
+            rgba(0, 255, 255, .03) 1px,
+            transparent 1px,
+            transparent 60px);
+}
+
+/* 📺 SCANLINES */
+.scanlines {
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(to bottom,
+            rgba(255, 255, 255, .03),
+            rgba(255, 255, 255, .03) 1px,
+            transparent 1px,
+            transparent 4px);
+    pointer-events: none;
+}
+
+/* 🤖 PANEL */
+.robot-panel {
+    position: relative;
+    z-index: 2;
+    padding: 70px 100px;
+    text-align: center;
+
+    border: 1px solid rgba(0, 255, 255, .25);
+    background: rgba(0, 20, 30, .6);
+    backdrop-filter: blur(18px);
+
+    box-shadow:
+        0 0 40px rgba(0, 255, 255, .25),
+        inset 0 0 30px rgba(0, 255, 255, .1);
+}
+
+/* 🧠 TEXT */
+.robot-panel h1 {
+    font-size: 48px;
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+.robot-panel p {
+    margin-top: 10px;
+    font-size: 14px;
+    letter-spacing: 2px;
+    opacity: .7;
+}
+
+/* 📊 STATS */
+.stats {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.stat {
+    padding: 20px;
+    border: 1px solid rgba(0, 255, 255, .2);
+    background: rgba(0, 0, 0, .3);
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.stat span {
+    display: block;
+    font-size: 28px;
+    font-weight: 700;
+    color: #00ffff;
+    margin-bottom: 8px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Roboto:wght@300;400&display=swap');
+
+.container6 {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f6f4ef;
+    color: #2c2c2c;
+}
+
+/* 📜 CLASSIC BOX */
+.classic-box {
+    max-width: 620px;
+    padding: 70px 80px;
+    text-align: center;
+
+    background: #ffffff;
+    border: 1px solid #e2dfd8;
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, .08);
+}
+
+/* 🖋 TYPOGRAPHY */
+.classic-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 46px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.classic-box p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* 🔗 BUTTON */
+.classic-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 36px;
+
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+
+    color: #2c2c2c;
+    border: 1px solid #2c2c2c;
+    text-decoration: none;
+
+    transition: all .3s ease;
+}
+
+.classic-btn:hover {
+    background: #2c2c2c;
+    color: #fff;
+}

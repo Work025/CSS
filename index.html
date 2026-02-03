@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <span class="glow g1"></span>
+        <span class="glow g2"></span>
+        <span class="glow g3"></span>
+
+        <div class="glass">
+            Premium Hero Section
+        </div>
+
+        <svg class="wave" viewBox="0 0 1440 320">
+            <path fill="#020017"
+                d="M0,224L80,213.3C160,203,320,181,480,170.7C640,160,800,160,960,170.7C1120,181,1280,203,1360,213.3L1440,224V320H0Z" />
+        </svg>
+    </div>
+
+    <div class="container2">
+        <div class="mouse-glow"></div>
+
+        <div class="panel neon">
+            <h1>Next Level Section</h1>
+            <p>Neon • 3D • Interactive</p>
+        </div>
+    </div>
+
+    <div class="container3">
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+
+        <div class="content">
+            <h2>Creative Section</h2>
+            <p>
+                Soft gradients, organic shapes and calm motion.
+                This section feels light, modern and premium.
+            </p>
+
+            <div class="cards">
+                <div class="card">Design</div>
+                <div class="card">Motion</div>
+                <div class="card">UX</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container4">
+        <div class="split left">
+            <h1>BRUTAL</h1>
+        </div>
+
+        <div class="split right">
+            <p>
+                Strong typography.<br>
+                Minimal colors.<br>
+                Maximum impact.
+            </p>
+            <button>Explore</button>
+        </div>
+    </div>
+
+    <div class="container5">
+        <div class="scanlines"></div>
+
+        <div class="robot-panel">
+            <h1>ROBOT SYSTEM</h1>
+            <p>Artificial • Logic • Precision</p>
+
+            <div class="stats">
+                <div class="stat">
+                    <span>98%</span>
+                    Accuracy
+                </div>
+                <div class="stat">
+                    <span>2.4ms</span>
+                    Response
+                </div>
+                <div class="stat">
+                    <span>AI-X9</span>
+                    Core
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container6">
+        <div class="classic-box">
+            <h2>Classic Design</h2>
+            <p>
+                Timeless layout with elegant typography and calm colors.
+                Perfect for blogs, portfolios and business websites.
+            </p>
+
+            <a href="#" class="classic-btn">Read More</a>
+        </div>
+    </div>
+
+
+    <script>
+        const glow = document.querySelector('.mouse-glow');
+
+        window.addEventListener('mousemove', (e) => {
+            glow.style.left = e.clientX + 'px';
+            glow.style.top = e.clientY + 'px';
+        });
+    </script>
+
+</body>
+
+</html>
